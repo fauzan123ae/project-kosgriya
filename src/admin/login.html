@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Admin</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-sm">
+
+    <!-- TITLE -->
+    <h2 class="text-2xl font-bold text-center mb-6">
+      Login Admin
+    </h2>
+
+    <!-- FORM -->
+    <form id="loginForm" class="space-y-4">
+
+      <!-- USERNAME -->
+      <div>
+        <label class="text-sm font-medium text-gray-700">Username</label>
+        <input type="text" id="username" placeholder="Masukkan username"
+          class="w-full mt-1 border border-gray-300 px-3 py-2 rounded-lg text-sm focus:ring-2 focus:ring-purple-500 outline-none">
+      </div>
+
+      <!-- PASSWORD -->
+      <div>
+        <label class="text-sm font-medium text-gray-700">Password</label>
+        <input type="password" id="password" placeholder="Masukkan password"
+          class="w-full mt-1 border border-gray-300 px-3 py-2 rounded-lg text-sm focus:ring-2 focus:ring-purple-500 outline-none">
+      </div>
+
+      <!-- BUTTON -->
+      <button type="submit"
+        class="w-full bg-purple-600 text-white py-2 rounded-lg text-sm hover:bg-purple-700 transition">
+        Login
+      </button>
+
+    </form>
+
+    <!-- ERROR -->
+    <p id="error" class="text-red-500 text-xs mt-4 text-center"></p>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script type="module" src="/src/js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak - Griya Kost</title>
+
+  <!-- Tailwind -->
+  <link rel="stylesheet" href="/src/style.css" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body class="bg-gray-100 pt-[65px]">
+
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center py-12">
+    <h1 class="text-4xl font-bold">Hubungi Kami</h1>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="max-w-4xl mx-auto px-6 py-10 space-y-8">
+
+    <!-- ALAMAT -->
+    <div class="bg-white p-6 rounded-xl shadow-md flex items-start gap-4">
+      <div class="text-purple-600 text-2xl">📍</div>
+      <div>
+        <h2 class="font-bold text-lg">Alamat</h2>
+        <p class="text-gray-600 text-sm">
+          Jl. Apel Manis No.01, Manisrejo, <br />
+          Kec. Taman, Kota Madiun, Jawa Timur 63138
+        </p>
+      </div>
+    </div>
+
+    <!-- TELEPON -->
+    <div class="bg-white p-6 rounded-xl shadow-md flex items-start gap-4">
+      <div class="text-purple-600 text-2xl">📞</div>
+      <div>
+        <h2 class="font-bold text-lg">Telepon & WhatsApp</h2>
+        <p class="text-gray-600 text-sm">
+          <a
+            href="https://wa.me/6285941057465?text=Halo%20saya%20ingin%20bertanya%20tentang%20Griya%20Kost%20Kencana%20Ungu"
+            target="_blank"
+            class="text-purple-600 font-medium hover:underline"
+          >
+            +62 859-4105-7465
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="bg-white p-4 rounded-xl shadow-md">
+      <iframe
+        src="https://www.google.com/maps?q=Griya+Kost+Kencana+Ungu+Madiun&output=embed"
+        class="w-full h-80 rounded-lg border-0"
+        loading="lazy"
+      >
+      </iframe>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- ICON -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>
